@@ -1,6 +1,4 @@
-/* =========================
-   GLOBAL FIX (ADDED)
-========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,9 +9,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/* =========================
-   ORIGINAL + FIXED
-========================= */
 .container{
     display: flex;
     justify-content: center;
@@ -24,7 +19,7 @@ html {
 }
 
 h1{
-    font-size: clamp(32px, 5vw, 50px); /* FIXED */
+    font-size: clamp(32px, 5vw, 50px); 
     color: rgb(218, 221, 231);
     font-family: 'Playfair Display ', serif;
 }
@@ -44,7 +39,6 @@ p{
     margin: auto;
 }
 
-/* NAV (old version kept, only responsiveness improved) */
 .nav{
     display: flex;
     justify-content: flex-start;
@@ -52,8 +46,8 @@ p{
     margin: 0;
     padding: 10px 20px;
     list-style: none;
-    flex-wrap: wrap; /* FIXED */
-    gap: 10px;       /* FIXED */
+    flex-wrap: wrap; 
+    gap: 10px;       
 }
 
 .nav li{
@@ -68,73 +62,67 @@ p{
     text-shadow: 0px 1px 3px rgba(0,0,0,0.8);
 }
 
-/* =========================
-   BACKGROUND BOXES (UNCHANGED)
-========================= */
 #box1{
-    background-image: url("jay-gajjar-nMWrV29cg6c-unsplash.jpg");
+    background-image: url("images/cheese_garlic_bread.jpg");
     background-size:cover;
     background-repeat: no-repeat;
 }
 #box2{
-    background-image: url("close-up-delicious-pizza.jpg");
+    background-image: url("images/close-up-delicious-pizza.jpg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box3{
-    background-image: url("ben-lei-flFd8L7_B3g-unsplash.jpg");
+    background-image: url("images/red_sauce_pasta.jpg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box4{
-    background-image: url("delicious-burger-with-fresh-ingredients.jpg");
+    background-image: url("images/delicious-burger.jpg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box5{
-    background-image: url("dum_biryani.jpeg");
+    background-image: url("images/dum_biryani.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box6{
-    background-image: url("roll.jpeg");
+    background-image: url("images/roll.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box7{
-    background-image: url("tiramisu_2.jpeg");
+    background-image: url("images/tiramisu_2.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box8{
-    background-image: url("chocolate.jpeg");
+    background-image: url("images/chocolate_iceCream.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box9{
-    background-image: url("Butter_chicken.jpeg");
+    background-image: url("images/Butter_chicken.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box10{
-    background-image: url("Chicken_Alfredo_Pasta.jpeg");
+    background-image: url("images/Chicken_Alfredo_Pasta.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box11{
-    background-image: url("lasagna.jpeg");
+    background-image: url("images/lasagna.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 #box12{
-    background-image: url("Italian_Bruschetta_with_mozzarella.jpeg");
+    background-image: url("images/Italian_Bruschetta_with_mozzarella.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
 }
 
-/* =========================
-   MENU GRID (FIXED)
-========================= */
 .menu{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* FIXED */
@@ -143,9 +131,6 @@ p{
     border: none;
 }
 
-/* =========================
-   CARD (FIXED ONLY RESPONSIVE)
-========================= */
 .food-cart{
     width: 100%;
     margin:auto;
@@ -161,7 +146,6 @@ p{
     transform: translateY(-6px);
 }
 
-/* IMAGE */
 .food-img{
     width: 100%;
     aspect-ratio: 4 / 3;
@@ -170,7 +154,6 @@ p{
     image-rendering: -webkit-optimize-contrast;
 }
 
-/* INFO */
 .food-info{
     padding: 15px;
     text-align: center;
@@ -204,12 +187,9 @@ p{
     background: #e74c3c;
 }
 
-/* =========================
-   HERO SECTION (MIN FIX)
-========================= */
 .hero{
     min-height: 80vh;
-    background-image: url("restaurant_2.jpg");
+    background-image: url("images/restaurant_2.jpg");
     background-size: cover;
     background-position: center;
     position: relative;
@@ -217,7 +197,6 @@ p{
     flex-direction: column;
 }
 
-/* overlay */
 .hero::before{
     content: "";
     position: absolute;
@@ -226,19 +205,17 @@ p{
     z-index: 2;
 }
 
-/* NAVBAR (FIXED RESPONSIVE PADDING ONLY) */
 .navbar{
     position: relative;
     z-index: 2;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px clamp(20px, 5vw, 60px); /* FIXED */
+    padding: 20px clamp(20px, 5vw, 60px); 
     color: white;
     flex-wrap: wrap;
 }
 
-/* HERO TEXT */
 .hero-content{
     position: relative;
     z-index: 2;
@@ -255,13 +232,13 @@ p{
 }
 
 .hero-content h1{
-    font-size: clamp(32px, 6vw, 64px); /* FIXED */
+    font-size: clamp(32px, 6vw, 64px); 
     color: #fff;
     margin-bottom: 10px;
 }
 
 .tagline{
-    font-size: clamp(16px, 2.5vw, 22px); /* FIXED */
+    font-size: clamp(16px, 2.5vw, 22px); 
     color: #ffd6cf;
     font-style: italic;
     margin-bottom: 20px;
@@ -270,15 +247,13 @@ p{
 }
 
 .description{
-    font-size: clamp(14px, 2vw, 18px); /* FIXED */
+    font-size: clamp(14px, 2vw, 18px); 
     color: #f1f1f1;
     max-width: 700px;
     line-height: 1.6;
 }
 
-/* =========================
-   FORM (FIXED RESPONSIVE)
-========================= */
+
 form{
     margin-top: 10px;
     display: flex;
@@ -297,7 +272,7 @@ input{
     padding: 9px;
     font-size: 14px;
     width: 100%;
-    max-width: 250px; /* FIXED */
+    max-width: 250px; 
     border: 2px solid rgb(105, 62, 62);
     border-radius: 10px;
 }
@@ -312,9 +287,6 @@ input{
     border-radius: 10px;
 }
 
-/* =========================
-   FOOTER (UNCHANGED)
-========================= */
 .footer{
     background: #2c2c2c;
     color: #fff;
@@ -352,9 +324,6 @@ input{
     color: #ccc;
 }
 
-/* =========================
-   MOBILE FIXES ONLY
-========================= */
 @media (max-width: 768px){
     .menu{
         padding: 20px;
